@@ -1,4 +1,4 @@
-# lc0236__lowest_common_ancestor_of_bt.py
+1# lc0236__lowest_common_ancestor_of_bt.py
 # Given a binary tree, find the lowest common ancestor (LCA) of two given nodes in the tree.
 # The lowest common ancestor is defined between two nodes p and q as the lowest node in T that has both p and q as descendants (where we allow a node to be a descendant of itself).
 # All Node.val are unique.
@@ -29,6 +29,7 @@ def lowest_common_ancestor_of_bt(root: Node|None, p: int, q: int) -> Node|None:
     # base cases
     if ( root is None ):
         return None
+    # when either p or q is the LCA, it "hides" the other node
     if ( (root.data == p) or (root.data == q) ):
         return root
 
