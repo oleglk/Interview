@@ -3,10 +3,10 @@
 # Return the array of max values for all sliding windows.
 
 # LOAD:
-# import sys;  import os;  sys.path.insert(0, os.getcwd());  from lc0238__sliding_window_maximum import *
+# import sys;  import os;  sys.path.insert(0, os.getcwd());  from lc0239__sliding_window_maximum import *
 
 # RELOAD:
-# import importlib;    import lc0238__sliding_window_maximum;  importlib.reload(lc0238__sliding_window_maximum);  from lc0238__sliding_window_maximum import *
+# import importlib;    import lc0239__sliding_window_maximum;  importlib.reload(lc0239__sliding_window_maximum);  from lc0239__sliding_window_maximum import *
 
 # The idea: maintain max-heap of (element, index) - add to it element entering window, remove all elements that left window, take the window-maximum from it.
 # See: https://algo.monster/liteproblems/239
